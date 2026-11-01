@@ -18,6 +18,8 @@ Download a Linux ISO of your choice and place it in the same directory as your i
 ## 5. Mount the ISO to your installer
 Open the installer script in a text editor and search for the 'configuration' section. Replace the default "ISO_NAME" with the file name of your ISO (including the .iso extension). Configure the FPS and SCALE accordingly (larger ISO = more FPS and larger SCALE).
 ## 6. Run the installer script
-Run the installer script by opening it in your terminal or a code editor with a built-in terminal like [Visual Studio Code](https://code.visualstudio.com/download). Done, you've installed Iqondo Linux.
-## 7. Cancel the installation (optional)
+Run the installer script by opening it in your terminal or a code editor with a built-in terminal like [Visual Studio Code](https://code.visualstudio.com/download).
+## 7. Stare at your screen
+Immerse yourself in the injection process - stare at your screen until you feel like all you can think of is the Linux source code. This will automatically create a partition within your brain. Don't blink too hard, or you might end up with a corrupted brain partition.
+## 8. Cancel the installation (optional)
 To cancel any ongoing installation, press Q. Closing the window will not stop the installation.
