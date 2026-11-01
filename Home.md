@@ -5,6 +5,5 @@
 Welcome to the Iqondo Linux wiki! Below is a list of pages you may find useful.
 
 ## Pages
-- Installation
-- Configuration
-- Errors
+- [Installation](https://github.com/ImDevi/iqondo-linux/wiki/Installation)
+- [Configuration](https://github.com/ImDevi/iqondo-linux/wiki/Configuration)
