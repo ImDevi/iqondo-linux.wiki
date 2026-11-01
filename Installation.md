@@ -1,4 +1,4 @@
-# Installation
+# Installation guide
 Below is a step-by-step installation guide for Iqondo Linux.
 
 ## 1. Download Python
